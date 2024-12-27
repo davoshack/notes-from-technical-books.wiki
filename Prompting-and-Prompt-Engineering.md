@@ -1,0 +1,2 @@
+Whether using or building AI, you must know how best to communicate with it. This is especially true for generative AI models, which primarily interact with the user through language input. Users can ask the model to perform a specific task by providing a textual description or instruction. In a broad sense, this input from users is a “prompt.” Prompting is how humans can talk to AI. It is a way to tell an AI agent what we want and how we want it using human language.
+
