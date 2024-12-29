@@ -13,3 +13,6 @@
 13. Don’t rely solely on writing skills; **prompt engineering requires a mix of clear communication and systematic thinking**. Good writers aren’t necessarily good prompt engineers, and vice versa.
 14. When working with customers, help them understand the realities of user input. **Guide them to consider real-world usage patterns** rather than idealized scenarios.
 15. **Practice looking at data and model outputs extensively**. Familiarize yourself with how the model responds to different types of prompts and inputs.
+
+_As demonstrated here, optimizing prompts manually can be time-consuming and inconsistent. This is where advanced tools like [DSPy](https://github.com/stanfordnlp/dspy) come in, offering a systematic approach to designing and fine-tuning prompts. DSPy is a particularly powerful open framework for algorithmically optimizing LLM prompts, enabling users to create more structured and effective interactions._
+
