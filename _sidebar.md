@@ -4,3 +4,7 @@
 [DSPy (Deep Structured Prompts for Python)](https://github.com/davoshack/notes-from-technical-books/wiki/DSPy-(Deep-Structured-Prompts-for-Python))
 
 [Prompting and Prompt Engineering](https://github.com/davoshack/notes-from-technical-books/wiki/Prompting-and-Prompt-Engineering)
+
+
+***
+## AI Engineering
