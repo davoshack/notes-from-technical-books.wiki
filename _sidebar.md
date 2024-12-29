@@ -5,6 +5,9 @@
 
 [Prompting and Prompt Engineering](https://github.com/davoshack/notes-from-technical-books/wiki/Prompting-and-Prompt-Engineering)
 
+[Prompting Techniques](https://github.com/davoshack/notes-from-technical-books/wiki/Prompting-Techniques)
+
+
 
 ***
 ## AI Engineering
